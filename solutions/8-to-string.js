@@ -1,0 +1,37 @@
+export function Point(x, y) {
+  this.x = x;
+  this.y = y;
+}
+
+Point.prototype.getX = function getX() {
+  return this.x;
+};
+
+Point.prototype.getY = function getY() {
+  return this.y;
+};
+
+// BEGIN
+Point.prototype.toString = function() {
+  return `(${this.x}, ${this.y})`;
+};
+// END
+
+export function Segment(beginPoint, endPoint) {
+    this.beginPoint = beginPoint;
+    this.endPoint = endPoint;
+  }
+  
+Segment.prototype.getBeginPoint = function getBeginPoint() {
+    return this.beginPoint;
+  };
+  
+Segment.prototype.getEndPoint = function getEndPoint() {
+    return this.endPoint;
+  };
+
+// BEGIN
+Segment.prototype.toString = function() {
+  return `[${this.beginPoint.toString()}, ${this.endPoint.toString()}]`;
+};
+// END
